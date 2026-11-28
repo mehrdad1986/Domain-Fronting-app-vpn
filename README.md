@@ -20,12 +20,7 @@ This proxy acts as a MITM (Man-in-the-Middle) to:
 
 ## Credits
 
-Based on the excellent work by **@patterniha**:
-- Original V2Ray config: MITM-DomainFronting_v23
-- Donations:
-  - USDT (BEP20): `0x76a768B53Ca77B43086946315f0BDF21156bF424`
-  - USDT (TRC20): `TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o`
-  - TON: `UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i`
+Based on the V2Ray MITM-DomainFronting_v23 configuration.
 
 ## Features
 
@@ -298,13 +293,6 @@ This is free and open source software for educational and research purposes.
 **Use responsibly and at your own risk.**
 
 ## Donations
-
-If you find this useful, consider supporting the original author **@patterniha**:
-
-- **USDT (BEP20):** `0x76a768B53Ca77B43086946315f0BDF21156bF424`
-- **USDT (TRC20):** `TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o`
-- **TON:** `UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i`
-
 ---
 
 **Happy Fronting! 🚀**

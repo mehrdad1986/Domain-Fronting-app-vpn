@@ -448,13 +448,6 @@ netflixFront := &Front{
 
 ## Credits
 
-**Original Concept:**
-- **@patterniha** - V2Ray MITM-DomainFronting_v23 config
-- Donations:
-  - USDT (BEP20): `0x76a768B53Ca77B43086946315f0BDF21156bF424`
-  - USDT (TRC20): `TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o`
-  - TON: `UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i`
-
 **Implementation:**
 - Go port with enhanced documentation and tooling
 

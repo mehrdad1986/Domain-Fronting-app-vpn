@@ -284,7 +284,6 @@ Configure your system to use a trusted DNS server (1.1.1.1 or 8.8.8.8) instead o
 
 - Initial implementation: Analysis of V2Ray MITM-DomainFronting_v23 config
 - Critical fixes (v1.1): Expert security review and corrections
-- Original concept: @patterniha (V2Ray config author)
 
 ## License
 
