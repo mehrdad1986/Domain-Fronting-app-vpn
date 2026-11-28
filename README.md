@@ -2,10 +2,6 @@
 
 A Go implementation of domain fronting technology that enables bypassing network censorship.
 
-## ⚠️ Version 1.2 - Latest Stable
-
-**Production ready with performance improvements!** v1.2 adds circuit-breaker resilience, local DNS handling for private names, and better memory management. See [CHANGELOG.md](CHANGELOG.md) for details.
-
 ## What is Domain Fronting?
 
 Domain fronting is a censorship circumvention technique where:
@@ -18,10 +14,6 @@ This proxy acts as a MITM (Man-in-the-Middle) to:
 - Re-encrypt it with domain fronting to a CDN
 - The CDN then routes to the real destination
 
-## Credits
-
-Based on the V2Ray MITM-DomainFronting_v23 configuration.
-
 ## Features
 
 ✅ **Mixed local proxy:** HTTP CONNECT and SOCKS5 CONNECT on `127.0.0.1:10808`
@@ -31,7 +23,7 @@ Based on the V2Ray MITM-DomainFronting_v23 configuration.
 - GitHub/Reddit/Fastly CDN (via github.githubassets.com)
 - Facebook/Instagram/WhatsApp (via www.microsoft.com)
 
-✅ **Fronted DNS-over-HTTPS (v1.1):**
+✅ **Fronted DNS-over-HTTPS:**
 - DNS queries routed through Cloudflare (1.1.1.1) with fake SNI
 - Bypasses ISP DNS poisoning
 - 5-minute caching for performance
@@ -240,7 +232,8 @@ customFront := &Front{
 
 ```
 mitm/
-├── main.go           # Complete proxy implementation
+├── main.go           # Main proxy implementation
+├── mainv2.go         # Alternative version with cert generator
 ├── go.mod            # Go module definition
 ├── go.sum            # Dependency checksums
 ├── mycert.crt        # CA certificate (you generate)
@@ -263,28 +256,6 @@ curl -x http://127.0.0.1:10808 https://youtube.com
 
 # Or set browser proxy and browse normally
 ```
-
-## Comparison with V2Ray Config
-
-This Go implementation replicates:
-
-| V2Ray Feature | Go Implementation |
-|--------------|-------------------|
-| `inbounds[].protocol=mixed` | HTTP CONNECT and SOCKS5 CONNECT |
-| `inbounds[].protocol=tunnel` | TLS Server (MITM decryption) |
-| `outbounds[].tls-repack-*` | `dialFront()` function |
-| `routing.rules` | `rules[]` array |
-| `dns.hosts` | Hardcoded redirects |
-| `policy.levels` | Connection timeouts |
-| Certificate `usage=issue` | CA.leafFor() |
-| `fingerprint=chrome` | uTLS HelloChrome_Auto |
-| `alpn=fromMitM` | ALPN copying |
-| `verifyPeerCertByName` | verifyChain() |
-| Block IPs | rejectBlockPage() |
-
-This is an approximation of the supplied config. Geosite and GeoIP groups are
-represented by hand-maintained domain rules, and the V2Ray fake DNS and DNS
-server inbounds are not reproduced. SOCKS5 UDP ASSOCIATE is also unsupported.
 
 ## License
 
