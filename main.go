@@ -1,6 +1,6 @@
-// MITM Domain Fronting Proxy
+// Janex Domain Fronting Proxy
 //
-// A Go implementation that replicates the V2Ray MITM-DomainFronting_v23 config.
+// A Go implementation of domain fronting technology for bypassing censorship.
 // This proxy intercepts HTTPS traffic, decrypts it with a local CA, then re-encrypts it
 // with domain fronting to bypass censorship. DNS lookups are also fronted (DoH over a
 // fake SNI), so a poisoned local resolver can't block a domain before fronting even starts.
@@ -1119,8 +1119,8 @@ func main() {
 	flag.Parse()
 
 	log.Println("╔════════════════════════════════════════════════════════════════╗")
-	log.Println("║      MITM Domain Fronting Proxy v1.2                          ║")
-	log.Println("║      Based on V2Ray MITM-DomainFronting_v23 config            ║")
+	log.Println("║      Janex Domain Fronting Proxy v1.2                         ║")
+	log.Println("║      Censorship-Free Internet Gateway                         ║")
 	log.Println("╚════════════════════════════════════════════════════════════════╝")
 	log.Println()
 

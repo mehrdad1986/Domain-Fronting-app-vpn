@@ -1,6 +1,6 @@
 # 🚀 START HERE
 
-**MITM Domain Fronting Proxy v1.1** - Your censorship-free internet gateway.
+**Janex Domain Fronting Proxy v1.2** - Your censorship-free internet gateway.
 
 ---
 

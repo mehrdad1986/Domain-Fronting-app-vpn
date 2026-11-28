@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to the MITM Domain Fronting Proxy project.
+All notable changes to the Janex Domain Fronting Proxy project.
 
 ## [1.2.0] - 2026-11-28
 

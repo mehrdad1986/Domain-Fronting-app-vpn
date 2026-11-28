@@ -1,6 +1,6 @@
-# MITM Domain Fronting Proxy v1.2
+# Janex Domain Fronting Proxy v1.2
 
-A Go implementation of the V2Ray MITM-DomainFronting_v23 configuration that enables domain fronting to bypass network censorship.
+A Go implementation of domain fronting technology that enables bypassing network censorship.
 
 ## ⚠️ Version 1.2 - Latest Stable
 
@@ -292,7 +292,6 @@ This is free and open source software for educational and research purposes.
 
 **Use responsibly and at your own risk.**
 
-## Donations
 ---
 
 **Happy Fronting! 🚀**

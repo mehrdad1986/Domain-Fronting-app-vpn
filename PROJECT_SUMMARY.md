@@ -1,8 +1,8 @@
-# MITM Domain Fronting Proxy - Project Summary
+# Janex Domain Fronting Proxy - Project Summary
 
 ## Overview
 
-A complete Go implementation of the V2Ray MITM-DomainFronting_v23 configuration that enables domain fronting for bypassing network censorship.
+A complete Go implementation of domain fronting technology for bypassing network censorship.
 
 **Created:** November 28, 2026  
 **Location:** `D:\mitm`  
