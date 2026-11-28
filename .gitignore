@@ -1,0 +1,43 @@
+# Binaries
+mitm
+#mitm.exe (Allow main.exe and mainv2.exe to be committed)
+#*.exe (Allow .exe files for distribution)
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+
+# Certificate files (NEVER commit private keys!)
+mycert.key
+*.key
+*.pem
+
+# Certificate files (OK to commit .crt for documentation, but be careful)
+# Uncomment if you want to ignore all certificates:
+# mycert.crt
+# *.crt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
